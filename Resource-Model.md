@@ -1,4 +1,6 @@
-Resource Models can be JSON or YAML files. This file describes the valid properties of a Resource Model.
+Resource Models can be JSON or YAML files. Resource Models are used to configure tables in your database. They are also used to set up the API interface for interacting with that resource.
+
+This file documents all of the valid properties of a Resource Model, with examples.
 
 ### `name`
 
