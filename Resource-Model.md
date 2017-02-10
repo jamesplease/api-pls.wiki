@@ -1,7 +1,7 @@
 A Resource Model is a description of a resource in your web application. api-pls works by reading Resource Models, and then using them to do two things:
 
 1. Create and modify tables in your database
-2. Configure endpoints for you to use to interact with the data in the database
+2. Configure endpoints for you to use to interact with the data in your database
 
 Resource Models can be authored as files in your project's repository. api-pls supports either JSON or YAML Resource Model files.
 
