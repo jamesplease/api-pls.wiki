@@ -1,6 +1,11 @@
-Resource Models can be JSON or YAML files. Resource Models are used to configure tables in your database. They are also used to set up the API interface for interacting with that resource.
+A Resource Model is a description of a resource in your web application. api-pls works by reading Resource Models, and then using them to do two things:
 
-This file documents all of the valid properties of a Resource Model, with examples.
+1. Create and modify tables in your database
+2. Configure endpoints for you to use to interact with the data in the database
+
+Resource Models can be authored as files in your project's repository. api-pls supports either JSON or YAML Resource Model files.
+
+This page documents all of the valid properties of a Resource Model, with examples. The examples use YAML, although you may also use JSON on your own project if you prefer.
 
 ### `name`
 
