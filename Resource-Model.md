@@ -5,7 +5,7 @@ A Resource Model is a description of a resource in your web application. api-pls
 
 Resource Models are generally stored as files in your project's repository. As you change your Resource Model definition, api-pls can run migrations to keep your database up to date. api-pls supports either JSON or YAML Resource Model files.
 
-This page documents all of the valid properties of a Resource Model, with examples. Although these examples use YAML, you may also use JSON on your own project if you prefer.
+This page documents all of the valid properties of a Resource Model, with examples. Although these examples use YAML, you may also use JSON in your project if you prefer.
 
 ### `name`
 
