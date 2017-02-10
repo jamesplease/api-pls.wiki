@@ -26,8 +26,8 @@ An object that determines which actions are allowed against this resource. For i
 
 ```yaml
 actions:
-  readOne: true
-  readMany: true
+  read_one: true
+  read_many: true
   create: false
   update: false
   delete: false
@@ -44,9 +44,9 @@ pagination: false
 # configure pagination
 pagination:
   # the size of each page when the request does not specify a size
-  defaultPageSize: 5
+  default_page_size: 5
   # the page to return when the request does not specify a page
-  defaultPageNumber: 0
+  default_page_number: 0
 ```
 
 ### `attributes`
