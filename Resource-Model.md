@@ -62,7 +62,9 @@ By default, all resources will be paginated from the API. You can use this optio
 ```yaml
 # disable pagination
 pagination: false
+```
 
+```yaml
 # configure pagination
 pagination:
   # the size of each page when the request does not specify a size
@@ -76,7 +78,7 @@ pagination:
 Attributes can be loosely thought of as the "data" associated with a resource. A person might have `first_name` and `last_name` attributes, for instance.
 
 ```yaml
-meta:
+attributes:
   # Short hand definition. This field is nullable.
   first_name: 'VARCHAR(30)'
 
