@@ -1,13 +1,30 @@
-A Resource Model is a description of a resource in your web application. api-pls works by reading Resource Models, and then using them to do two things:
+A Resource Model is a description of a resource in your web application.
+
+- [What are Resource Models used for?](#what-are-resource-models-used-for)
+- [Where do I create and store Resource Models?](#where-do-i-create-and-store-resource-models)
+- [Is there a JSON Schema for Resource Models?](#is-there-a-json-schema-for-resource-models)
+- [Definition](#definition)
+
+### What are Resource Models used for?
+
+api-pls works by reading Resource Models. It uses them to do two things:
 
 1. Create and modify tables in your database
 2. Configure endpoints for you to use to interact with the data in your database
 
+### Where do I create and store Resource Models?
+
 Resource Models are generally stored as files in your project's repository. As you change your Resource Model definition, api-pls can run migrations to keep your database up to date. api-pls supports either JSON or YAML Resource Model files.
+
+### Is there a JSON Schema for Resource Models?
+
+Yes. You can download it here: [Resource Model JSON Schema](https://github.com/jmeas/api-pls/blob/master/lib/validate-resource-model/util/resource-model-schema.json)
+
+### Definition
 
 This page documents all of the valid properties of a Resource Model, with examples. Although these examples use YAML, you may also use JSON in your project if you prefer.
 
-### `name`
+#### `name`
 
 This is the name of the resource. It is also used as the name of the database table. Names must be unique
 across your entire application. This is the only required property.
@@ -16,16 +33,16 @@ across your entire application. This is the only required property.
 name: 'book'
 ```
 
-### `plural_form`
+#### `plural_form`
 
-The plural form of the resource name. If omitted, then it is computed by appending an "s" to the provided `name`.
+The plural form of the resource name. If omitted, then it is computed by appending an "s" to the provided `name`. The plural form is the name that consumers of the API will use most often: it is used as the name of the URL and in the data transferred via HTTP.
 
 ```yaml
 name: 'person'
 plural_form: 'people'
 ```
 
-### `actions`
+#### `actions`
 
 An object that determines which actions are allowed against this resource. For instance, if you're making a read-only resource, then you could disable the other CRUD operations.
 
@@ -38,7 +55,7 @@ actions:
   delete: false
 ```
 
-### `pagination`
+#### `pagination`
 
 By default, all resources will be paginated from the API. You can use this option to configure the pagination strategy, or disable it entirely.
 
@@ -54,7 +71,7 @@ pagination:
   default_page_number: 0
 ```
 
-### `attributes`
+#### `attributes`
 
 Attributes can be loosely thought of as the "data" associated with a resource. A person might have `first_name` and `last_name` attributes, for instance.
 
@@ -69,7 +86,7 @@ meta:
     nullable: false
 ```
 
-### `relationships`
+#### `relationships`
 
 Resources are often related. For instance, a `cat` resource might have an owner, which is a `person` resource. Use this property of a Resource Model to describe those relationships.
 
@@ -86,7 +103,7 @@ relations:
   nickname: "many-to-many"
 ```
 
-### `meta`
+#### `meta`
 
 Meta is appropriate for any information that does not make sense as an `attribute` or a `relationship`. You 
 may put anything that you want in `meta`. The structure a `meta` attribute is identical to the `attribute`, defined above.
@@ -102,7 +119,7 @@ meta:
     nullable: false
 ```
 
-### `built_in_meta_attributes`
+#### `built_in_meta_attributes`
 
 Resource models come with two meta attributes out of the box: `created_at` and `updated_at`. They are date times
 that reflect, well, when the model was created and updated. You can use this property of a Resource Model to
