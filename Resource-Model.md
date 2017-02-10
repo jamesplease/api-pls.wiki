@@ -59,7 +59,19 @@ Coming soon.
 
 ### `meta`
 
-Coming soon.
+Meta is appropriate for any information that does not make sense as an `attribute` or a `relationship`. You 
+may put anything that you want in `meta`. The structure a `meta` attribute is identical to the `attribute`, defined above.
+
+```yaml
+meta:
+  # Short hand definition. This field is nullable.
+  copyright: 'VARCHAR(30)'
+
+  # Long hand definition. This can be used to set a field as non-nullable
+  value:
+    type: 'NUMERIC(9, 2)'
+    nullable: false
+```
 
 ### `built_in_meta_attributes`
 
@@ -69,8 +81,8 @@ disable these built in meta attributes.
 
 ```yaml
 built_in_meta_attributes:
-  # disable created_at
+  # Disable created_at
   created_at: false
-  # disable updated_at
+  # Disable updated_at
   updated_at: false
 ```
