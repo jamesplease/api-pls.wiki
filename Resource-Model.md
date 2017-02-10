@@ -66,7 +66,17 @@ meta:
 
 ### `relationships`
 
-Coming soon.
+Resources are often related. For instance, a `cat` resource might have an owner, which is a `person` resource. Use this property of a Resource Model to describe those relationships.
+
+```yaml
+relations:
+  # This is the name of the field. The database column will store the foreign key as "owner_id"
+  owner:
+    # This must be a resource that also has its own Resource Model
+    resource: 'person'
+    # What kind of relationship they have. One of: "many-to-one", "many-to-many", "one-to-one"
+    relationship: 'many-to-one'
+```
 
 ### `meta`
 
