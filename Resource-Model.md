@@ -24,7 +24,7 @@ plural_form: 'people'
 
 An object that determines which actions are allowed against this resource. For instance, if you're making a read-only resource, then you could disable the other CRUD operations.
 
-```
+```yaml
 actions:
   readOne: true
   readMany: true
@@ -33,3 +33,44 @@ actions:
   delete: false
 ```
 
+### `pagination`
+
+By default, all resources will be paginated from the API. You can use this option to configure the pagination strategy, or disable it entirely.
+
+```yaml
+# disable pagination
+pagination: false
+
+# configure pagination
+pagination:
+  # the size of each page when the request does not specify a size
+  defaultPageSize: 5
+  # the page to return when the request does not specify a page
+  defaultPageNumber: 0
+```
+
+### `attributes`
+
+Coming soon.
+
+### `relationships`
+
+Coming soon.
+
+### `meta`
+
+Coming soon.
+
+### `built_in_meta_attributes`
+
+Resource models come with two meta attributes out of the box: `created_at` and `updated_at`. They are date times
+that reflect, well, when the model was created and updated. You can use this property of a Resource Model to
+disable these built in meta attributes.
+
+```yaml
+built_in_meta_attributes:
+  # disable created_at
+  created_at: false
+  # disable updated_at
+  updated_at: false
+```
