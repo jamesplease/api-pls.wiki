@@ -76,6 +76,9 @@ relations:
     resource: 'person'
     # What kind of relationship they have. One of: "many-to-one", "many-to-many", "one-to-one"
     relationship: 'many-to-one'
+
+  # This short hand can be used when the relation name is the same as the resource name
+  nickname: "many-to-many"
 ```
 
 ### `meta`
