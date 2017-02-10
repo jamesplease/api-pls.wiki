@@ -51,7 +51,18 @@ pagination:
 
 ### `attributes`
 
-Coming soon.
+Attributes can be loosely thought of as the "data" associated with a resource. A person might have `first_name` and `last_name` attributes, for instance.
+
+```yaml
+meta:
+  # Short hand definition. This field is nullable.
+  first_name: 'VARCHAR(30)'
+
+  # Long hand definition. This can be used to set a field as non-nullable
+  last_name:
+    type: 'VARCHAR(30)'
+    nullable: false
+```
 
 ### `relationships`
 
