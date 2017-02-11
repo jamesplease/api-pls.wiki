@@ -93,7 +93,7 @@ attributes:
 Resources are often related. For instance, a `cat` resource might have an owner, which is a `person` resource. Use this property of a Resource Model to describe those relationships.
 
 ```yaml
-relations:
+relationships:
   # This is the name of the field. The database column will store the foreign key as "owner_id"
   owner:
     # This must be a resource that also has its own Resource Model
@@ -121,14 +121,14 @@ meta:
     nullable: false
 ```
 
-#### `built_in_meta_attributes`
+#### `built_in_meta`
 
 Resource models come with two meta attributes out of the box: `created_at` and `updated_at`. They are date times
 that reflect, well, when the model was created and updated. You can use this property of a Resource Model to
-disable these built in meta attributes.
+disable built in meta.
 
 ```yaml
-built_in_meta_attributes:
+built_in_meta:
   # Disable created_at
   created_at: false
   # Disable updated_at
