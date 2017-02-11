@@ -100,6 +100,8 @@ relationships:
     resource: 'person'
     # What kind of relationship they have. One of: "many-to-one", "many-to-many", "one-to-one"
     relationship: 'many-to-one'
+    # Require that there is always an owner
+    nullable: false
 
   # This short hand can be used when the relation name is the same as the resource name
   nickname: "many-to-many"
@@ -123,7 +125,7 @@ meta:
 
 #### `built_in_meta`
 
-Resource models come with two meta attributes out of the box: `created_at` and `updated_at`. They are date times
+Resource Models come with two meta attributes out of the box: `created_at` and `updated_at`. They are date times
 that reflect, well, when the model was created and updated. You can use this property of a Resource Model to
 disable built in meta.
 
