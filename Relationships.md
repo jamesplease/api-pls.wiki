@@ -1,0 +1,19 @@
+api-pls supports the following relationships between resources:
+
+- one-to-one
+- many-to-one
+- many-to-many
+
+### Defining Relationships
+
+Like most things that are resource-related, relationships are defined in your Resource Models. You can view the documentation around the `relationships` property of Resource Models [here](https://github.com/jmeas/api-pls/wiki/Resource-Model#relationships).
+
+Although relationships often involve two different resources, you should only define the relationship on one of the two models. Should you define the relationship on both resources involved in the relationship, then api-pls will be unable to work with your Resource Models, and it will throw an error.
+
+One tip for defining your relationships is to define it on whichever resource seems to make the most sense. For instance, if you have a one-to-one relationship between a "person" resource and a "ring" resource, you might decide to define the relationship on the "person" Resource Model. This is because it seems more natural to say that each person has one ring, rather than saying that each ring has one person (although they are technically equivalent statements).
+
+Note that api-pls doesn't matter which you define it on, so you may choose to ignore that bit of advice if you desire. Just be sure to only define the relationship on only **one** of the resources.
+
+### Relationships in the Database
+
+This section will describe how api-pls represents your relationships in the database. But it currently does not exist.
