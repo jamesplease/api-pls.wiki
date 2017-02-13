@@ -129,6 +129,8 @@ Resource Models come with two meta attributes out of the box: `created_at` and `
 that reflect, well, when the model was created and updated. You can use this property of a Resource Model to
 disable built in meta.
 
+To learn more about how `updated_at` works, refer to [this page](https://github.com/jmeas/api-pls/wiki/updated_at-Details).
+
 ```yaml
 built_in_meta:
   # Disable created_at
