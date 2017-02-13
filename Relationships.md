@@ -4,6 +4,8 @@ api-pls supports the following relationships between resources:
 - many-to-one
 - many-to-many
 
+Self-referential relationships are also supported (for instance, a "person" who has friends, which are also "person" resources).
+
 ### Defining Relationships
 
 Like most things that are resource-related, relationships are defined in your Resource Models. You can view the documentation around the `relationships` property of Resource Models [here](https://github.com/jmeas/api-pls/wiki/Resource-Model#relationships).
@@ -14,6 +16,10 @@ One tip for defining your relationships is to define it on whichever resource se
 
 Note that api-pls doesn't matter which you define it on, so you may choose to ignore that bit of advice if you desire. Just be sure to only define the relationship on only **one** of the resources.
 
+### The "Host" Resource
+
+As explained above, only one of the resources in a relationship will have the relationship described in its Resource Model. The resource that has the relationship in its Resource Model is called the Host resource.
+
 ### Relationships in the Database
 
-This section will describe how api-pls represents your relationships in the database. But it currently does not exist.
+This section will describe how api-pls represents your relationships in the database. It is coming soon.
