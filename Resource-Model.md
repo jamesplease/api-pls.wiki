@@ -90,7 +90,7 @@ attributes:
 
 #### `relationships`
 
-Resources are often related. For instance, a `cat` resource might have an owner, which is a `person` resource. Use this property of a Resource Model to describe those relationships.
+Resources are often related. For instance, a `cat` resource might have an owner, which is a `person` resource. Use this property of a Resource Model to describe those relationships. For more details on defining relationships, refer to [this page](https://github.com/jmeas/api-pls/wiki/Relationships).
 
 ```yaml
 relationships:
