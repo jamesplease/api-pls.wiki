@@ -20,6 +20,10 @@ Note that api-pls doesn't matter which you define it on, so you may choose to ig
 
 As explained above, only one of the resources in a relationship will have the relationship described in its Resource Model. The resource that has the relationship in its Resource Model is called the Host resource.
 
+Knowledge of Host Resources is useful to help with an understanding of the technical inner workings of api-pls, such as what's described in the rest of this article.
+
+Keep in mind that knowledge of what Host Resources are for is not necessary to successfully build and deploy applications with api-pls.
+
 ### Relationships in the Database
 
 This section will describe how api-pls represents your relationships in the database. It is coming soon.
