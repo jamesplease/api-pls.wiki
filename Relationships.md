@@ -1,11 +1,28 @@
-api-pls supports the following relationships between resources:
+Relationships are one of the primary reasons to use a system like pls-api, or any API that adheres to JSON API. 
+However, relationships are complex, and to get the most out of api-pls you will need to have an understanding of relationships in general, as well as how to configure relationships in api-pls.
+
+### Introduction
+
+Relationships in JSON API are treated as separate entities. In the same way that you can CRUD a "cat" resource, you can also CRUD any relationships that the cat has. For instance, consider a "cat" that has a relationship called "owner," which references a "person" resource. JSON API supports removing the owner of a cat by making a request to `DELETE /cat/1/relationships/owner`. This request does not affect the cat itself, nor the person who was once the owner. All that it does is disassociate the two.
+
+The above example, of a cat and its owner, is the example that this guide will continue to use it as covers the topic of relationships.
+
+### Cardinality
+
+The cardinality, or degree, of a relationship refers to how many of a given resource can be associated with another resource. I understand if that sentence is hard to understand. Cardinality is one of those concepts that is hard to communicate in a single sentence, but is simpler to understand with a few examples.
+
+Before we get to the examples, these are the types of cardinality that exist:
 
 - one-to-one
 - many-to-one
 - one-to-many
 - many-to-many
 
-Self-referential relationships are also supported (for instance, a "person" who has friends, which are also "person" resources).
+Note: Self-referential relationships are also supported (for instance, a "person" who has friends, which are also "person" resources).
+
+### Relationships Primer
+
+
 
 ### Defining Relationships
 
