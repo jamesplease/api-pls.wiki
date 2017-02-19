@@ -18,7 +18,7 @@ Resource Models are generally stored as files in your project's repository. As y
 
 ### Is there a JSON Schema for Resource Models?
 
-Yes. You can download it here: [Resource Model JSON Schema](https://github.com/jmeas/api-pls/blob/master/lib/validate-resource-model/util/resource-model-schema.json)
+Yes. You can download it here: [Resource Model JSON Schema](https://github.com/jmeas/api-pls/blob/master/lib/resource-model/resource-model-schema.json)
 
 ### Definition
 
