@@ -15,3 +15,7 @@ Updates to the relationship only affect the "one" in the relationship, and not t
 #### many-to-many
 
 Any change to this type of relationship will not change the `updated_at` of either resource involved.
+
+---
+
+For more information on relationships, how they're stored in the database, and how this may affect you, please refer to the [[Relationships|relationships]] page.
