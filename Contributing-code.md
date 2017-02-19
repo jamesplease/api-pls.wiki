@@ -20,7 +20,5 @@ Running the tests requires setting up a local Postgres database. For instruction
 
 ### Enabling logs in tests
 
-The api-pls server logs are disabled in tests. To turn them back on, set the `TEST_LOGS` environment variable to `true`. For instance,
-
-`TEST_LOGS=true npm test`
+The api-pls server logs are disabled in tests. To run the tests with the logs enabled, run `npm run test:logs`
 
