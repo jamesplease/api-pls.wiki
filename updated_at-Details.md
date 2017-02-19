@@ -2,15 +2,17 @@ The ["updated_at" meta value](https://github.com/jmeas/api-pls/wiki/Resource-Mod
 
 Most of the time, it should behave exactly as you'd expect: when you update the resource, then the `updated_at` value will change to reflect the time that the update occurred.
 
-However, due to the way relationships are stored in the underlying Postgres database, `updated_at` will behave differently for the different relationship types. If you intend to rely on `updated_at` for resources with relationships, then understanding how changes to those relationships affect `updated_at` could be useful to you.
+However, due to the way relationships are stored in the database, `updated_at` can behave unexpectedly in certain situations when a resource has relationships. If you intend to rely on `updated_at` for resources with relationships, then understanding how changes to those relationships affect `updated_at` will be useful to you.
 
 #### one-to-one
 
-Any update to the relationship will change the `updated_at` of both resources involved.
+Any update to the relationship will change the `updated_at` of the host resource.
 
 #### many-to-one
 
-Updates to the relationship only affect the "one" in the relationship, and not the many. For instance, if a person has many cats, and one of those cats is later removed, only that cat will have its `updated_at` changed. The person's `updated_at` will remain unchanged.
+Updates to the relationship only affect the host of the relationship.
+
+For instance, if a person has many cats, and one of those cats is later removed, only that cat will have its `updated_at` changed. The person's `updated_at` will remain unchanged.
 
 #### many-to-many
 
