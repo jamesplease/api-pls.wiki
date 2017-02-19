@@ -21,3 +21,5 @@ Any change to this type of relationship will not change the `updated_at` of eith
 ---
 
 For more information on relationships, how they're stored in the database, and how this may affect you, please refer to the [[Relationships|relationships]] page.
+
+> Note: there is [an open issue](https://github.com/jmeas/api-pls/issues/205) to make `updated_at` behave more consistently.
