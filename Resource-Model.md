@@ -98,12 +98,17 @@ relationships:
   owner:
     # This must be a resource that also has its own Resource Model
     resource: 'person'
-    # What kind of relationship they have. One of: "many-to-one", "many-to-many", "one-to-one"
-    relationship: 'many-to-one'
+    # What kind of relationship they have. One of: "many-to-one", "one-to-many", "many-to-many", "one-to-one"
+    cardinality: 'many-to-one'
     # Require that there is always an owner
     nullable: false
+    # Whether or not this resource is the host or guest for this relationship. 
+    # For more on hosted and guests relationships, see:
+    # https://github.com/jmeas/api-pls/wiki/Relationships
+    host: true
 
-  # This short hand can be used when the relation name is the same as the resource name
+  # This short hand can be used when the relation name is the same as the
+  # related resource, and this Resource Model is for the relationship host.
   nickname: "many-to-many"
 ```
 
