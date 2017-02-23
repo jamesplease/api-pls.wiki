@@ -1,5 +1,12 @@
 Contributing code typically requires setting up the project locally.
 
+### Prerequisites
+
+- [Node 7.6+](https://nodejs.org/en/)
+- A local PostgreSQL database (more on this below)
+
+### Getting Started
+
 Begin by cloning the repository:
 
 ```sh
@@ -21,4 +28,3 @@ Running the tests requires setting up a local Postgres database. For instruction
 ### Enabling logs in tests
 
 The api-pls server logs are disabled in tests. To run the tests with the logs enabled, run `npm run test:logs`
-
