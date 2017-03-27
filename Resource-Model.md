@@ -151,3 +151,11 @@ built_in_meta:
   # Disable updated_at
   updated_at: false
 ```
+
+#### `isAuthorized({ resourceDefinition, req, crudAction })`
+
+This is called for every request to CRUD a resource. Return `false` to cause the request to return a 401 Unauthorized response.
+
+- `resourceDefinition`: a [Resource Definition](https://github.com/jmeas/api-pls/wiki/Resource-Definition) for the resource being targeted
+- `req`: The Express request object
+- `crudAction`: A string representing the crud action. One of `readOne`, `readMany`, `update`, `delete`, or `create`.
