@@ -152,7 +152,7 @@ built_in_meta:
   updated_at: false
 ```
 
-#### `isAuthorized({ resourceDefinition, req, crudAction })`
+#### `is_authorized({ resourceDefinition, req, crudAction })`
 
 This is called for every request to CRUD a resource. Return `false` to cause the request to return a 401 Unauthorized response.
 
