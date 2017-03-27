@@ -14,15 +14,23 @@ api-pls works by reading Resource Models. It uses them to do two things:
 
 ### Where do I create and store Resource Models?
 
-Resource Models are generally stored as files in your project's repository. As you change your Resource Model definition, api-pls can run migrations to keep your database up to date. api-pls supports either JSON or YAML Resource Model files.
+Resource Models are generally stored as files in your project's repository. As you change your Resource Model definition, api-pls can run migrations to keep your database up to date. api-pls supports the following formats for your Resource Models:
+
+- JavaScript files (exporting a POJO from a CommonJS module)
+- JSON
+- YAML
+
+Note that only a subset of the Resource Model API is supported by the JSON and YAML files.
 
 ### Is there a JSON Schema for Resource Models?
 
 Yes. You can download it here: [Resource Model JSON Schema](https://github.com/jmeas/api-pls/blob/master/lib/resource-model/resource-model-schema.json)
 
+Note that given the nature of JSON Schema, it can only validate the serializable part of the Resource Model.
+
 ### Definition
 
-This page documents all of the valid properties of a Resource Model, with examples. Although these examples use YAML, you may also use JSON in your project if you prefer.
+This page documents all of the valid properties of a Resource Model, with examples. Although these examples use YAML, you may also use JSON, or JS, in your project if you prefer.
 
 #### `name`
 
