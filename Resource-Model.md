@@ -154,7 +154,7 @@ built_in_meta:
 
 #### `is_authorized({ resourceDefinition, req, crudAction })`
 
-This is called for every request to CRUD a resource. Return `false` to cause the request to return a 401 Unauthorized response.
+This is called for every request to CRUD a resource. Return `false` to cause the request to return a 401 Unauthorized response. This is only available when using a JavaScript file for your Model.
 
 - `resourceDefinition`: a [Resource Definition](https://github.com/jmeas/api-pls/wiki/Resource-Definition) for the resource being targeted
 - `req`: The Express request object
